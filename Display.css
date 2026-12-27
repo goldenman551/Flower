@@ -4,21 +4,23 @@
     h1 {
         font-family: Arial, sans-serif;
         font-weight: bold;
-        font-size: clamp(24px, 5vw, 36px);
-        margin-bottom: 30px;
+        font-size: clamp(28px, 4.5vw, 72px);
+        margin-bottom: clamp(20px, 2.5vw, 48px);
         text-align: center;
         color: #708090;
     }
     p {
         font-family: Arial, sans-serif;
-        margin-bottom: 20px;
-        font-size: clamp(14px, 2.5vw, 18px);
+        margin-bottom: clamp(16px, 2vw, 40px);
+        font-size: clamp(16px, 2.2vw, 32px);
         text-align: center;
         color: #BEBEBE;
     }
     .gift-box {
         width: 100%;
-        min-height: 400px;
+        max-width: 600px;
+        min-height: 45vh;
+        margin: 0 auto;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -26,8 +28,9 @@
     button {
         background-color: #E8D5DC;
         color: #ffffff;
-        border-radius: 5px;
-        padding: 10px 20px;
-        font-size: clamp(14px, 2vw, 16px);
+        border: none;
+        border-radius: clamp(5px, 0.8vw, 12px);
+        padding: clamp(12px, 1.5vw, 24px) clamp(24px, 3vw, 48px);
+        font-size: clamp(16px, 1.8vw, 28px);
         cursor: pointer;
     }
