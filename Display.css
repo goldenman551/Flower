@@ -1,17 +1,23 @@
     html{
         background-color: #ffffff;
     }
+    main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        gap: clamp(20px, 2.5vw, 48px);
+    }
     h1 {
         font-family: Arial, sans-serif;
         font-weight: bold;
         font-size: clamp(28px, 4.5vw, 72px);
-        margin-bottom: clamp(20px, 2.5vw, 48px);
         text-align: center;
         color: #708090;
     }
     p {
         font-family: Arial, sans-serif;
-        margin-bottom: clamp(16px, 2vw, 40px);
         font-size: clamp(16px, 2.2vw, 32px);
         text-align: center;
         color: #BEBEBE;
@@ -33,4 +39,20 @@
         padding: clamp(12px, 1.5vw, 24px) clamp(24px, 3vw, 48px);
         font-size: clamp(16px, 1.8vw, 28px);
         cursor: pointer;
+        transition: scale 0.25s ease;
+        animation: float 2s ease-in-out infinite;
+    }
+    button:hover {
+        scale: 1.06;
+    }
+    @keyframes float {
+        0% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-5px);
+        }
+        100% {
+            transform: translateY(0);
+        }
     }
