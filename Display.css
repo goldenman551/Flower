@@ -56,3 +56,6 @@
             transform: translateY(0);
         }
     }
+    .opened {
+        background-color: #f0f0f0;
+    }
